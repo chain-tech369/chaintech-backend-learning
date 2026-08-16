@@ -3297,3 +3297,261 @@ WHERE products.id = ?
 2026-08-10 19:19:40,063 - INFO - app.core.logger - Searching for product ID=999999
 2026-08-10 19:19:40,064 - WARNING - app.core.logger - Product not found. ID=999999
 2026-08-10 19:19:40,067 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:16:55,492 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,664 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,695 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:16:55,698 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:16:55,700 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,719 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,721 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:16:55,723 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:16:55,725 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,736 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:16:55,738 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:16:55,739 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:16:55,765 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,768 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:16:55,769 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:16:55,770 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:16:55,770 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:16:55,772 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:16:55,773 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:16:55,775 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:16:55,794 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:16:55,794 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:16:55,796 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:16:55,798 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:16:55,802 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:16:56,213 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:16:56,219 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:16:56,220 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:16:56,223 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:16:56,396 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:16:56,402 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:16:56,418 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:20:55,676 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:20:55,678 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:20:55,680 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:20:55,680 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:20:55,682 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:20:55,683 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:20:55,788 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,805 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,809 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:20:55,813 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:20:55,818 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,839 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,843 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:20:55,845 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:20:55,848 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,873 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:20:55,874 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:20:55,875 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:20:55,900 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,904 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:20:55,904 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:20:55,905 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:20:55,906 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:20:55,910 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:20:55,911 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:20:55,914 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,935 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:20:55,935 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:20:55,937 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:20:55,937 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:20:55,938 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:20:55,966 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:20:55,974 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:20:55,976 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:20:55,983 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:20:56,019 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:20:56,020 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:20:56,026 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:29:36,603 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:29:36,609 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:29:36,618 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:36,620 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:36,627 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:29:36,627 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:36,628 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:36,628 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:29:36,630 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:29:36,631 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:29:36,639 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:36,640 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:36,642 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:36,643 - WARNING - app.core.logger - Product not found. ID=1
+2026-08-15 23:29:36,824 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:36,846 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:36,883 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:29:36,887 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:29:36,921 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,006 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,030 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:37,041 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:37,050 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,112 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:29:37,118 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:29:37,132 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:29:37,195 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,207 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:29:37,208 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:37,210 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:37,213 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:29:37,216 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:29:37,218 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:29:37,233 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,275 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:29:37,275 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:29:37,276 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:29:37,276 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:29:37,283 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:29:37,316 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,332 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:29:37,333 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:29:37,340 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:29:37,377 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:29:37,378 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:29:37,379 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:35:47,112 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:35:47,114 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:35:47,121 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,124 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,130 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:35:47,130 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,131 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,132 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:35:47,134 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:35:47,135 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:35:47,142 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,143 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,145 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,146 - WARNING - app.core.logger - Product not found. ID=1
+2026-08-15 23:35:47,228 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:35:47,249 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:35:47,250 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:35:47,259 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:35:47,286 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,288 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,289 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:35:47,307 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:35:47,309 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:35:47,314 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:35:47,328 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:35:47,328 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,329 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,329 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:35:47,330 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:35:47,331 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:35:47,342 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:35:47,355 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:35:47,355 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:35:47,358 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:35:47,359 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:35:47,361 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:35:47,381 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:35:47,383 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:35:47,390 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:35:47,410 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:35:47,412 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:35:47,418 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:39:01,544 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:39:01,553 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:39:01,562 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:01,566 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:01,578 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:39:01,578 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:01,579 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:01,580 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:39:01,583 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:39:01,585 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:39:01,605 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:01,611 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:01,613 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:01,614 - WARNING - app.core.logger - Product not found. ID=1
+2026-08-15 23:39:01,625 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:01,627 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:01,632 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:39:01,632 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:01,633 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:01,634 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:39:01,639 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:01,640 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:02,027 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:39:02,054 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:39:02,056 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:39:02,062 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:39:02,123 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:02,127 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:02,130 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:39:02,162 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:02,164 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:02,170 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:39:02,237 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:39:02,237 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:02,239 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:02,239 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:39:02,244 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:39:02,245 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:39:02,250 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:39:02,294 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:39:02,295 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:02,301 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:02,304 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:39:02,309 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:39:02,463 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:39:02,468 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:39:02,473 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:39:02,537 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:39:02,541 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:39:02,548 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:43:19,287 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:43:19,291 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:43:19,299 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,301 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,308 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:43:19,309 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,310 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,310 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:43:19,313 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:43:19,314 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:43:19,323 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,325 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,326 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,328 - WARNING - app.core.logger - Product not found. ID=1
+2026-08-15 23:43:19,332 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,333 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,338 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:43:19,338 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,339 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,339 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:43:19,343 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,344 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,524 - INFO - httpx2 - HTTP Request: POST http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:43:19,540 - INFO - app.core.logger - Retrieving all products
+2026-08-15 23:43:19,541 - INFO - app.core.logger - Retrieved 1 product(s)
+2026-08-15 23:43:19,544 - INFO - httpx2 - HTTP Request: GET http://testserver/products/ "HTTP/1.1 200 OK"
+2026-08-15 23:43:19,571 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,573 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,576 - INFO - httpx2 - HTTP Request: GET http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:43:19,592 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,594 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,596 - INFO - httpx2 - HTTP Request: GET http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:43:19,613 - INFO - app.core.logger - Updating product ID=1
+2026-08-15 23:43:19,614 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,616 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,616 - INFO - app.core.logger - Committing update transaction
+2026-08-15 23:43:19,618 - INFO - app.core.logger - Refreshing updated product
+2026-08-15 23:43:19,619 - INFO - app.core.logger - Product updated successfully. ID=1
+2026-08-15 23:43:19,624 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:43:19,642 - INFO - app.core.logger - Updating product ID=999999
+2026-08-15 23:43:19,642 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,643 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,644 - WARNING - app.core.logger - Cannot update. Product ID=999999 not found
+2026-08-15 23:43:19,646 - INFO - httpx2 - HTTP Request: PUT http://testserver/products/999999 "HTTP/1.1 404 Not Found"
+2026-08-15 23:43:19,671 - INFO - app.core.logger - Searching for product ID=1
+2026-08-15 23:43:19,672 - INFO - app.core.logger - Product found. ID=1
+2026-08-15 23:43:19,678 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/1 "HTTP/1.1 200 OK"
+2026-08-15 23:43:19,696 - INFO - app.core.logger - Searching for product ID=999999
+2026-08-15 23:43:19,697 - WARNING - app.core.logger - Product not found. ID=999999
+2026-08-15 23:43:19,699 - INFO - httpx2 - HTTP Request: DELETE http://testserver/products/999999 "HTTP/1.1 404 Not Found"

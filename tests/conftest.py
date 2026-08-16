@@ -25,6 +25,10 @@ TestingSessionLocal = sessionmaker(
     bind=engine,
 )
 
+pytest_plugins = [
+    "tests.fixtures.product",
+]
+
 
 @pytest.fixture
 def db():
