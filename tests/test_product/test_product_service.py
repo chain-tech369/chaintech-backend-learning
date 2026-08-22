@@ -10,10 +10,7 @@ def test_create_product():
     service.repo = MagicMock()
 
     product_in = ProductCreate(
-        name="Laptop",
-        price=1500,
-        description="Gaming Laptop",
-        stoct=10
+        name="Laptop", price=1500, description="Gaming Laptop", stoct=10
     )
 
     expected_product = MagicMock()
@@ -30,10 +27,7 @@ def test_get_all():
 
     service.repo = MagicMock()
 
-    expected_products = [
-        MagicMock(),
-        MagicMock()
-    ]
+    expected_products = [MagicMock(), MagicMock()]
 
     service.repo.get_all.return_value = expected_products
 
@@ -62,10 +56,7 @@ def test_update_product():
 
     service.repo = MagicMock()
 
-    product_in = ProductUpdate(
-        name="Updated Laptop",
-        price=1800
-    )
+    product_in = ProductUpdate(name="Updated Laptop", price=1800)
 
     expected_product = MagicMock()
     service.repo.update_product.return_value = expected_product

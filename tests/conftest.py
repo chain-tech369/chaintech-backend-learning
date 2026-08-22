@@ -8,7 +8,6 @@ from app.db.base import Base
 from app.dependencies.dep_db import get_db
 from main import app
 
-
 SQLALCHEMY_DATABASE_URL = "sqlite:///:memory:"
 
 

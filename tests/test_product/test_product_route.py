@@ -1,4 +1,3 @@
-
 def test_create_product(client):
 
     response = client.post(
@@ -7,8 +6,8 @@ def test_create_product(client):
             "name": "Laptop",
             "price": 1500,
             "description": "Gaming Laptop",
-            "stoct": 10
-        }
+            "stoct": 10,
+        },
     )
 
     assert response.status_code == 200
@@ -57,11 +56,7 @@ def test_get_product_not_found(client):
 def test_update_product(client, product_data):
 
     response = client.put(
-        f"/products/{product_data.id}",
-        json={
-            "name": "Updated Phone",
-            "price": 600
-        }
+        f"/products/{product_data.id}", json={"name": "Updated Phone", "price": 600}
     )
 
     assert response.status_code == 200
@@ -76,11 +71,7 @@ def test_update_product(client, product_data):
 def test_update_product_not_found(client):
 
     response = client.put(
-        "/products/999999",
-        json={
-            "name": "Updated Product",
-            "price": 100
-        }
+        "/products/999999", json={"name": "Updated Product", "price": 100}
     )
 
     assert response.status_code == 404
@@ -88,9 +79,7 @@ def test_update_product_not_found(client):
 
 def test_delete_product(client, product_data):
 
-    response = client.delete(
-        f"/products/{product_data.id}"
-    )
+    response = client.delete(f"/products/{product_data.id}")
 
     assert response.status_code == 200
 

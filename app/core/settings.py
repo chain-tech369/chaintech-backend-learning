@@ -6,12 +6,9 @@ class Settings(BaseSettings):
     # database_url
     database_url: str
 
-
-
     model_config = SettingsConfigDict(
-        env_file=".env",
-        env_file_encoding="utf-8",
-        case_sensitive=False
+        env_file=".env", env_file_encoding="utf-8", case_sensitive=False
     )
 
-settings = Settings()    
+
+settings = Settings()
