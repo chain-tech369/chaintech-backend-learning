@@ -1,0 +1,8 @@
+myenv/
+app.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+coverage.xml
+app.log

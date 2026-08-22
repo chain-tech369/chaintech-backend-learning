@@ -1,0 +1,13 @@
+[tool.black]
+exclude = '''
+/(
+    \.venv
+  | myenv
+  | venv
+  | \.tox
+  | \.pytest_cache
+  | \.git
+  | build
+  | dist
+)/
+'''
